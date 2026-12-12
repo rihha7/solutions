@@ -2,7 +2,9 @@ defmodule Solution do
   @moduledoc """
   [1351] Count Negative Numbers in a Sorted Matrix (4)
 
-  Testcases:
+  Given a m x n matrix `grid` which is sorted in non-increasing order both row-wise and column-wise, return the number of negative numbers in `grid`.
+
+  Additional Testcases:
     [[-1,-2,-3]]
     [[-1]]
     [[0]]
